@@ -1,5 +1,5 @@
 #Sample Docs
 
 ##Provausio.Data
-- DynamicSort<T>
+- [DynamicSort](https://github.com/dasjestyr/provausio/wiki/DynamicSort-T-)
 - PropertyFilter<T>
