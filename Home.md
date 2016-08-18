@@ -2,4 +2,4 @@
 
 ##Provausio.Data
 - [DynamicSort](https://github.com/dasjestyr/provausio/wiki/DynamicSort-T-)
-- PropertyFilter<T>
+- [PropertyFilter](https://github.com/dasjestyr/provausio/wiki/PropertyFilter)
